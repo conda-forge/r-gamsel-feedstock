@@ -10,7 +10,7 @@ source:
   sha256: 41706201d04d0ed04872b0f02643037adc136d4eee498c91fc2eeba5c499839d
 
 build:
-  number: 0
+  number: 1
   # Windows builds fail with MinGW64 pseudo relocation errors
   # This is a known limitation with complex C code on Windows MinGW
   skip: true  # [win]
